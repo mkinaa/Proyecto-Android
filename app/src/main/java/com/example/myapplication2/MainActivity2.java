@@ -14,5 +14,21 @@ public class MainActivity2 extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main2);
 
+        Music.startMusic(this);
+
+
+    Button botonVolver = findViewById(R.id.button3);
+        botonVolver.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity2.this, MainActivity.class);
+            startActivity(intent);
+            finish();
+        });
+    Button buttonLevel1 = findViewById(R.id.buttonLevel1);
+        buttonLevel1.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity2.this, MainActivity3.class);
+            startActivity(intent);
+            finish();
+        });
+
     }
 }
